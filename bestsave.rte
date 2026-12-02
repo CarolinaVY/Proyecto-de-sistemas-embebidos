@@ -1,0 +1,301 @@
+ (routes 
+  (resolution mm 100000)
+  (parser
+  )
+  (parser
+  )
+  (structure_out
+   (layer TOP (type signal)
+   )
+   (layer I1 (type signal)
+   )
+   (layer I2 (type signal)
+   )
+   (layer I3 (type signal)
+   )
+   (layer I4 (type signal)
+   )
+   (layer I5 (type signal)
+   )
+   (layer I6 (type signal)
+   )
+   (layer I7 (type signal)
+   )
+   (layer I8 (type signal)
+   )
+   (layer I9 (type signal)
+   )
+   (layer I10 (type signal)
+   )
+   (layer I11 (type signal)
+   )
+   (layer I12 (type signal)
+   )
+   (layer I13 (type signal)
+   )
+   (layer I14 (type signal)
+   )
+   (layer BOT (type signal)
+   )
+  )
+  (library_out
+  (padstack $VIA#0_SIGNAL
+   (shape (circ TOP 76200 0 0))
+   (shape (circ I1 76200 0 0))
+   (shape (circ I2 76200 0 0))
+   (shape (circ I3 76200 0 0))
+   (shape (circ I4 76200 0 0))
+   (shape (circ I5 76200 0 0))
+   (shape (circ I6 76200 0 0))
+   (shape (circ I7 76200 0 0))
+   (shape (circ I8 76200 0 0))
+   (shape (circ I9 76200 0 0))
+   (shape (circ I10 76200 0 0))
+   (shape (circ I11 76200 0 0))
+   (shape (circ I12 76200 0 0))
+   (shape (circ I13 76200 0 0))
+   (shape (circ I14 76200 0 0))
+   (shape (circ BOT 76200 0 0))
+  )
+  (padstack $VIA#0_POWER
+   (shape (circ TOP 76200 0 0))
+   (shape (circ I1 76200 0 0))
+   (shape (circ I2 76200 0 0))
+   (shape (circ I3 76200 0 0))
+   (shape (circ I4 76200 0 0))
+   (shape (circ I5 76200 0 0))
+   (shape (circ I6 76200 0 0))
+   (shape (circ I7 76200 0 0))
+   (shape (circ I8 76200 0 0))
+   (shape (circ I9 76200 0 0))
+   (shape (circ I10 76200 0 0))
+   (shape (circ I11 76200 0 0))
+   (shape (circ I12 76200 0 0))
+   (shape (circ I13 76200 0 0))
+   (shape (circ I14 76200 0 0))
+   (shape (circ BOT 76200 0 0))
+  )
+  )
+  (network_out
+   (Net #00072 
+   (rule
+   )
+   (wire (path BOT 101600  7000000 4766000 7038100 4766000 7038100 5250000
+     7044000 5250000)
+    (connect (terminal pin R1-0) (terminal pin LCD-11))
+   )
+   )
+   (Net #00075 
+   (rule
+   )
+   (wire (path BOT 101600  4758000 5250000 4758000 4826000 3937000 4826000
+     3937000 5969000 7366000 5969000 7366000 1968500 5508000 1968500
+     5508000 2250000)
+    (connect (terminal pin LCD-2) (terminal pin POT-1))
+   )
+   )
+   (Net +12 
+   (rule
+   )
+   )
+   (Net +3.3 
+   (rule
+   )
+   (wire (path BOT 101600  -6500000 4250000 -6500000 2250000)
+    (connect (terminal pin INA226-0) (terminal pin MLX90614-0))
+    (attr bus)
+   )
+   )
+   (Net +5 
+   (rule
+   )
+   (wire (path BOT 101600  6790000 5250000 6790000 5715000 4064000 5715000
+     4064000 4953000 4504000 4953000 4504000 5250000)
+    (connect (terminal pin LCD-10) (terminal pin LCD-1))
+   )
+   )
+   (Net +6 
+   (rule
+   )
+   (wire (path BOT 101600  5000380 7500000 5000380 6932313 -806227 6932313
+     -806227 5254000 -3000000 5254000)
+    (connect (terminal pin FUENTE-1) (terminal pin DT-06-4))
+   )
+   )
+   (Net CUCHILLA 
+   (rule
+   )
+   (wire (path BOT 101600  -524000 -2750000 -524000 -2105059 -317500 -2105059
+     -317500 1798500 -500000 1798500)
+    (connect (terminal pin "PUENTE H"-3) (terminal pin U2-24))
+   )
+   )
+   (Net D4 
+   (rule
+   )
+   (wire (path BOT 101600  5774000 5250000 5774000 3937000 2540000 3937000
+     2540000 2312500 1030000 2312500)
+    (connect (terminal pin LCD-6) (terminal pin U2-9))
+   )
+   )
+   (Net D5 
+   (rule
+   )
+   (wire (path BOT 101600  1030000 2058500 2919422 2058500 2919422 3810000
+     6028000 3810000 6028000 5250000)
+    (connect (terminal pin U2-8) (terminal pin LCD-7))
+   )
+   )
+   (Net D6 
+   (rule
+   )
+   (wire (path BOT 101600  1030000 1804500 3873500 1804500 3873500 3556000
+     6282000 3556000 6282000 5250000)
+    (connect (terminal pin U2-7) (terminal pin LCD-8))
+   )
+   )
+   (Net D7 
+   (rule
+   )
+   (wire (path BOT 101600  1030000 1550500 4564569 1550500 4564569 3302000
+     6536000 3302000 6536000 5250000)
+    (connect (terminal pin U2-6) (terminal pin LCD-9))
+   )
+   )
+   (Net EN 
+   (rule
+   )
+   (wire (path BOT 101600  5520000 5250000 5520000 4191000 2286000 4191000
+     2286000 2566500 1030000 2566500)
+    (connect (terminal pin LCD-5) (terminal pin U2-10))
+   )
+   )
+   (Net GND 
+   (rule
+   )
+   (wire (path BOT 101600  7000000 3750000 7000000 4191000 7239000 4191000
+     7239000 5524500 5080000 5524500 5080000 5461000)
+    (connect (terminal pin R1-1) (terminal wire))
+   )
+   (wire (path BOT 101600  5080000 5461000 5266000 5461000 5266000 5250000)
+    (connect (terminal wire) (terminal pin LCD-4))
+   )
+   (wire (path BOT 101600  4250000 5250000 4250000 5461000 5080000 5461000)
+    (connect (terminal pin LCD-0) (terminal wire))
+   )
+   (wire (path BOT 101600  3556000 6638276 5500760 6638276 5500760 7500000)
+    (connect (terminal wire) (terminal pin FUENTE-2))
+   )
+   (wire (path BOT 101600  -3000000 5000000 -635000 5000000 -635000 6638276
+     3556000 6638276)
+    (connect (terminal pin DT-06-3) (terminal wire))
+   )
+   (wire (path BOT 101600  -6246000 2250000 -6246000 578575 -3996000 578575
+     -3996000 -250000)
+    (connect (terminal pin MLX90614-1) (terminal pin "SENSOR MAGNETICO"-1))
+   )
+   (wire (path BOT 101600  6016000 2250000 6016000 2540000 5270500 2540000
+     5270500 1714500 7747000 1714500 7747000 7500000 5500760 7500000)
+    (connect (terminal pin POT-2) (terminal pin FUENTE-2))
+   )
+   (wire (path BOT 101600  7000000 3750000 7000000 2540000 6286500 2540000)
+    (connect (terminal pin R1-1) (terminal wire))
+   )
+   (wire (path BOT 101600  6286500 2540000 6286500 2250000 6016000 2250000)
+    (connect (terminal wire) (terminal pin POT-2))
+   )
+   (wire (path BOT 101600  -3000000 5000000 -6246000 5000000 -6246000 4250000)
+    (connect (terminal pin DT-06-3) (terminal pin INA226-1))
+   )
+   (wire (path BOT 101600  -6246000 4250000 -6246000 2250000)
+    (connect (terminal pin INA226-1) (terminal pin MLX90614-1))
+    (attr bus)
+   )
+   )
+   (Net MGNT 
+   (rule
+   )
+   (wire (path BOT 101600  -4250000 -250000 -4250000 -3111500 1397000 -3111500
+     1397000 -635000 762000 -635000 762000 1042500 1030000 1042500)
+    (connect (terminal pin "SENSOR MAGNETICO"-0) (terminal pin U2-4))
+   )
+   )
+   (Net PWM1 
+   (rule
+   )
+   (wire (path BOT 101600  492000 -2750000 492000 2306500 -500000 2306500)
+    (connect (terminal pin "PUENTE H"-1) (terminal pin U2-19))
+   )
+   )
+   (Net PWM2 
+   (rule
+   )
+   (wire (path BOT 101600  -500000 2052500 -16000 2052500 -16000 -2750000)
+    (connect (terminal pin U2-23) (terminal pin "PUENTE H"-2))
+   )
+   )
+   (Net RS 
+   (rule
+   )
+   (wire (path BOT 101600  1030000 2820500 2032000 2820500 2032000 4508500
+     5012000 4508500 5012000 5250000)
+    (connect (terminal pin U2-11) (terminal pin LCD-3))
+   )
+   )
+   (Net RX 
+   (rule
+   )
+   (wire (path BOT 101600  -500000 3068500 -3365500 3068500 -3365500 4746000
+     -3000000 4746000)
+    (connect (terminal pin U2-14) (terminal pin DT-06-2))
+   )
+   )
+   (Net SCL 
+   (rule
+   )
+   (wire (path BOT 101600  -500000 1290500 -3619500 1290500 -3619500 4445000
+     -5992000 4445000 -5992000 4250000)
+    (connect (terminal pin U2-26) (terminal pin INA226-2))
+   )
+   (wire (path BOT 101600  -5992000 4250000 -5992000 2250000)
+    (connect (terminal pin INA226-2) (terminal pin MLX90614-2))
+    (attr bus)
+   )
+   )
+   (Net SDA 
+   (rule
+   )
+   (wire (path BOT 101600  -500000 1036500 -5270500 1036500 -5270500 2250000
+     -5738000 2250000)
+    (connect (terminal pin U2-27) (terminal pin MLX90614-3))
+   )
+   (wire (path BOT 101600  -5738000 4250000 -5738000 2250000)
+    (connect (terminal pin INA226-3) (terminal pin MLX90614-3))
+    (attr bus)
+   )
+   )
+   (Net TX 
+   (rule
+   )
+   (wire (path BOT 101600  -500000 3322500 -1031246 3322500 -1031246 4492000
+     -3000000 4492000)
+    (connect (terminal pin U2-13) (terminal pin DT-06-1))
+   )
+   )
+   (Net VCC/VDD 
+   (rule
+   )
+   (wire (path BOT 101600  5000000 2250000 5000000 788500 1030000 788500)
+    (connect (terminal pin POT-0) (terminal pin U2-38))
+   )
+   )
+   (Net VIBRATORIO 
+   (rule
+   )
+   (wire (path BOT 101600  -500000 2560500 635000 2560500 635000 -1427820
+     1000000 -1427820 1000000 -2750000)
+    (connect (terminal pin U2-16) (terminal pin "PUENTE H"-0))
+   )
+   )
+  )
+ )

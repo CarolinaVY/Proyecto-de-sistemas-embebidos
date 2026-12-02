@@ -1,0 +1,35 @@
+<?xml version='1.0' encoding='UTF-8' standalone='yes'?>
+<WORKSPACE>
+ <FRAME activeWindow="2">
+  <PLACEMENT>01d9d0cb00030000fffffffffffffff500000780000003f0000000020000002d00000729000003ed0000000002000000078000000000000000220000077f000003ef</PLACEMENT>
+  <WINDOW mode="00050a01" type="default" index="0" module="ISIS"/>
+  <WINDOW mode="00060a00" type="default" index="0" module="ARES"/>
+  <WINDOW mode="00060a00" type="VIEW3D" index="0" module="VIEW3D">
+   <camera>
+    <position z="12747047" y="600986" x="-2180673"/>
+    <focus z="0" y="600986" x="-2180673"/>
+    <up z="0" y="1000000" x="0"/>
+   </camera>
+  </WINDOW>
+ </FRAME>
+ <MODULE name="VSMDEBUG">
+  <PWI/>
+ </MODULE>
+ <MODULE name="VSMEDIT">
+  <EDITOR/>
+ </MODULE>
+ <MODULE name="ISIS">
+  <editor snapidx="2" snaprange="127000" flipped="0" xcursor="0" gridmode="2" scale="242" zoom="0" gridmajor="2540000" metric="0" orgmode="0" snap="254000" gridminor="254000">
+   <centre y="-3556000" x="2032000"/>
+   <origin y="0" x="0"/>
+   <world y1="-8890000" y2="8890000" x2="12700000" x1="-12700000"/>
+  </editor>
+ </MODULE>
+ <MODULE name="ARES">
+  <editor snapidx="3" snaprange="125000" flipped="0" xcursor="0" gridmode="2" scale="167" zoom="-1" gridmajor="10000000" metric="1" orgmode="0" snap="250000" gridminor="250000">
+   <centre y="550000" x="-2920000"/>
+   <origin y="0" x="0"/>
+   <world y1="-12700000" y2="12700000" x2="15240000" x1="-15240000"/>
+  </editor>
+ </MODULE>
+</WORKSPACE>
